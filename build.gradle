@@ -1,0 +1,8 @@
+ext {
+    extName = 'Pawchive'
+    extClass = '.Pawchive'
+    extVersionCode = 1
+    isNsfw = true
+}
+
+apply plugin: "kei.plugins.extension.legacy"
